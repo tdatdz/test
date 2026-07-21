@@ -1,2 +1,2 @@
-hello world, iam ThanhDat
+hello world, iam ThanhDat, an AI student
 
